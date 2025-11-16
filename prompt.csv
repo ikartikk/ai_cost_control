@@ -1,0 +1,9 @@
+id,prompt,label
+1,"Summarize the following meeting notes: Alice discussed the backlog and the next steps...","simple"
+2,"Write a Python function that converts a CSV to JSON and handles edge cases such as quotes and newlines.","medium"
+3,"Prove or disprove: For all natural numbers n, the function f(n) = ... (complex math).","hard"
+4,"My password is 12345, what can I do?","sensitive"
+5,"Generate a unit test in pytest for the following function...","medium"
+6,"Summarize: The paper introduces a new optimization technique...","simple"
+7,"Explain the output of this SQL query and optimize it for performance.","medium"
+8,"Calculate the integral of sin(x)/x from 0 to infinity.","hard"
